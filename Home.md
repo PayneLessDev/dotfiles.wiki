@@ -2,13 +2,13 @@ Component | Name
 ------------ | -------------
 CPU |Intel Core i5-6600K
 Motherboard | Z170X-Gaming 3
-Memory |
-Storage |
-Video Card |
-Case |
+Memory | 32 GB
+Storage | 2x 232 GB nvme M.2 Samsung 970 Pro
+Video Card | 
+Case | Inwin 303
 Power Supply |
 Operating System |[Manjaro](https://github.com/PayneLessDev/dotfiles/wiki/Unix), [Windows 10](https://github.com/PayneLessDev/dotfiles/wiki/Windows)		
-Monitor(s) | 34" LG 34UC79G Ultrawide curved, 29" LG 34UC79G Ultrawide.
+Monitor(s) | 34" LG 34UC79G Ultrawide curved, 29" LG 34UC79G Ultrawide .
 Headphones | Audio-Technica ATH-AD700X
 Keyboard | [Corne](https://github.com/PayneLessDev/dotfiles/wiki/Keyboard)
 Mouse | Swiftpoint Z
