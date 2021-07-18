@@ -8,7 +8,7 @@ Storage |
 Video Card |
 Case |
 Power Supply |
-Operating System |[Unix](https://github.com/PayneLessDev/dotfiles/wiki/Unix), [Windows](https://github.com/PayneLessDev/dotfiles/wiki/Windows)		
+Operating System |[Manjaro](https://github.com/PayneLessDev/dotfiles/wiki/Unix), [Windows 10](https://github.com/PayneLessDev/dotfiles/wiki/Windows)		
 Monitor(s) |
 Headphones |
 Keyboard | [Corne](https://github.com/PayneLessDev/dotfiles/wiki/Keyboard)
