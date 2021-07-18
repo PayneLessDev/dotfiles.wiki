@@ -1,5 +1,3 @@
-# Hardware
-
 Component | Name
 ------------ | -------------
 CPU |Intel Core i5-6600K
@@ -13,9 +11,9 @@ Power Supply |
 Operating System |[Unix](https://github.com/PayneLessDev/dotfiles/wiki/Unix), [Windows](https://github.com/PayneLessDev/dotfiles/wiki/Windows)		
 Monitor(s) |
 Headphones |
-Keyboard |
+Keyboard | [Corne](https://github.com/PayneLessDev/dotfiles/wiki/Keyboard)
 Mouse |
 Speakers |
 Webcam |
-Laptop | [Mac](https://github.com/PayneLessDev/dotfiles/wiki/Mac)
-Phone | [Android](https://github.com/PayneLessDev/dotfiles/wiki/Android)
+Laptop | [Macbook Air 2019](https://github.com/PayneLessDev/dotfiles/wiki/Mac)
+Phone | [Pixel 3 XL](https://github.com/PayneLessDev/dotfiles/wiki/Android)
