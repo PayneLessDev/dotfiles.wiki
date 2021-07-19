@@ -17,5 +17,6 @@ Controller | Steam Controller
 Speakers | Audioengine A5+, S8 Powered Subwoofer, D1 DAC
 Webcam | Logitech C922 Pro
 Mic | Blue Yeticaster with Arm
+Chair | JÄRVFJÄLLET
 Laptop | [Macbook Air 2019](https://github.com/PayneLessDev/dotfiles/wiki/Mac)
 Phone | [Pixel 3 XL](https://github.com/PayneLessDev/dotfiles/wiki/Android)
