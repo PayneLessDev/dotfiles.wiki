@@ -20,3 +20,4 @@ Mic | Blue Yeticaster with Arm
 Chair | JÄRVFJÄLLET
 Laptop | [Macbook Air 2019](https://github.com/PayneLessDev/dotfiles/wiki/Mac)
 Phone | [Pixel 3 XL](https://github.com/PayneLessDev/dotfiles/wiki/Android)
+Gaming | [World of Warcraft](https://github.com/PayneLessDev/dotfiles/wiki/World-of-Warcraft), [Counterstrike](https://github.com/PayneLessDev/dotfiles/wiki/CS:GO)
