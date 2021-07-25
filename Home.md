@@ -7,6 +7,7 @@ Storage | 2x 232 GB nvme M.2 Samsung 970 Pro
 Video Card | 
 Case | Inwin 303
 Power Supply |
+Font | JetBrains Mono
 Operating System |[Manjaro](https://github.com/PayneLessDev/dotfiles/wiki/Unix), [Windows 10](https://github.com/PayneLessDev/dotfiles/wiki/Windows)
 Browser | [Vivaldi](https://github.com/PayneLessDev/dotfiles/wiki/Vivaldi)
 Monitor(s) | 34" LG 34UC79G Ultrawide curved, 29" LG 34UC79G Ultrawide .
