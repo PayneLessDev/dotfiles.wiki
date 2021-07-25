@@ -10,14 +10,18 @@ Window Manager | Awesome
 Terminal | Kitty
 Editor | NeoVim
 Status | Polybar
+Notification | dunst
+
 
 ## CLI Tools
 Name | Description
 ------------ | -------------
 Taskwarrior | Task management
 Timewarrior | Time management
+calcurse | Terimal Calendar
 Ledger | Plain text accounting
 Neomutt | Email Client
+abook | contacts
 Ranger | File Explorer
 Pass | Password manager
 Irssi | IRC client
@@ -29,7 +33,9 @@ conky | System monitoring
 pandoc | Document converter
 GnuPG | pgp suite
 Doas | Privilege elevation
+dmenu | Launcher
 Exa | LS replacement
+xclip | clipboard
 
 ## GUI Tools
 Name | Description
