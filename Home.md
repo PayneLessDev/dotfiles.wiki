@@ -4,7 +4,7 @@ CPU |Intel Core i5-6600K
 Motherboard | Z170X-Gaming 3
 Memory | 32 GB
 Storage | 2x 232 GB nvme M.2 Samsung 970 Pro
-Video Card | 
+Video Card | Nvidia GTX 1070
 Case | Inwin 303
 Power Supply |
 Font | JetBrains Mono
