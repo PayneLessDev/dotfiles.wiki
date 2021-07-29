@@ -36,6 +36,8 @@ Doas | Privilege elevation
 dmenu | Launcher
 Exa | LS replacement
 xclip | clipboard
+youtube-dl | Youtube Downloader
+gallery-dl | Galley Downloader
 
 ## GUI Tools
 Name | Description
