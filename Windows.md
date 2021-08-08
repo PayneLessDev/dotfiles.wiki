@@ -15,9 +15,10 @@
 * vivaldi 
 * vlc
 
+***
+
 * bnet
 * discord
 * origin
 * steam
 * minecraft
-
