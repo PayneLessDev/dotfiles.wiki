@@ -18,6 +18,7 @@ Name | Description
 ------------ | -------------
 Taskwarrior | Task management
 Timewarrior | Time management
+Taskell | Kaban
 calcurse | Terimal Calendar
 Ledger | Plain text accounting
 Neomutt | Email Client
