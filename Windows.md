@@ -2,23 +2,29 @@
 * 7zip
 * Autohotkey
 * Bleachbit
-* dropbox
-* classic shell
-* ifranview
-* keepassxc
-* keypirinha
-* openhardware monitor
-* PIA vpn
-* qmk toolbox
-* spotify
-* terracopy
-* vivaldi 
-* vlc
+* Dropbox
+* Everything
+* Flux
+* Ifranview
+* Keepassxc
+* Keypirinha
+* Open hardware monitor
+* Open Shell
+* Spotify
+* ShareX
+* Start killer
+* Terracopy
+* Vivaldi 
+* Vlc
 
 ***
 
-* bnet
-* discord
-* origin
-* steam
-* minecraft
+* Battle.net
+  * Curseforge
+  * Trade Skill Master
+  * Tukui Client
+  * Raider.io client
+* Origin
+* Steam
+* Minecraft Launcher
+* Discord
