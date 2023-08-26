@@ -26,5 +26,6 @@
   * Raider.io client
 * Origin
 * Steam
+* GOG Galaxy
 * Minecraft Launcher
 * Discord
